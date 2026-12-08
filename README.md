@@ -90,8 +90,8 @@ O que me interessa é a ponte entre **software e dados**: sistemas que funcionam
 ## 📈 GitHub
  
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=cristina-dos-santos&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="Estatísticas GitHub de Cristina dos Santos" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristina-dos-santos&layout=compact&hide_border=true&theme=tokyonight" alt="Linguagens mais usadas" />
+  <img width="49%" src="https://raw.githubusercontent.com/cristina-dos-santos/cristina-dos-santos/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas GitHub" />
+  <img width="49%" src="https://raw.githubusercontent.com/cristina-dos-santos/cristina-dos-santos/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 </div>
  
 <br>
