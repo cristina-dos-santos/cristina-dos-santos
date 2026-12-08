@@ -12,7 +12,7 @@
  
 ---
  
-## 👩🏽‍💻 Sobre mim
+## Sobre mim
  
 Sou licenciada em Engenharia Informática pela Universidade Católica de Angola, com uma base sólida em **back-end (Java e Spring Boot)** e **bases de dados relacionais**, e estou a transitar para a área de **dados**.
  
