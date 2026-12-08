@@ -1,4 +1,4 @@
-<h1 align="center">Olá, sou a Cristina dos Santos 👋🏽</h1>
+<h1 align="center">Olá, sou Cristina dos Santos! </h1>
  
 <p align="center">
   <b>Engenheira Informática · Back-End · Engenharia de Dados</b><br>
@@ -20,18 +20,18 @@ Gosto de acompanhar uma solução do início ao fim: levanto requisitos, modelo 
  
 O que me interessa é a ponte entre **software e dados**: sistemas que funcionam bem e dados em que se pode confiar.
  
-## 🌱 O que ando a fazer
+## O que ando a fazer
  
-- 🎓 Pós-graduação em **Modern Data Engineering** na Universidade Europeia (2026–2027)
-- 🔧 A trabalhar com **pipelines de dados** (Polars e PySpark), **plataformas cloud** e **MLOps**
-- 📊 A aprofundar **Power BI** e fundamentos de Data Science e IA
+- Pós-graduação em **Modern Data Engineering** na Universidade Europeia (2026–2027)
+- A trabalhar com **pipelines de dados** (Polars e PySpark), **plataformas cloud** e **MLOps**
+- A aprofundar **Power BI** e fundamentos de Data Science e IA
  
-## 💼 Experiência
+## Experiência
  
 - **Administradora da Aplicação Kimoce** · TotalEnergies (Programa Young & Graduate) — qualidade e disponibilidade de dados críticos, relatórios de gestão e automatização de tarefas com Power Automate
 - **Desenvolvedora de Software** · WiConnect — APIs RESTful com Java e Spring Boot, PostgreSQL/MySQL, Scrum, Swagger e testes de qualidade
  
-## 🛠️ Tecnologias
+## Tecnologias
  
 **Back-end**
  
@@ -79,15 +79,14 @@ O que me interessa é a ponte entre **software e dados**: sistemas que funcionam
  
 > Também trabalho com **Microserviços**, **APIs RESTful**, **WebSockets**, **UML** e **Scrum**.
  
-## 🎓 Formação e certificações
+## Formação e certificações
  
 - Pós-graduação em Modern Data Engineering · Universidade Europeia (em curso)
 - Licenciatura em Engenharia Informática · Universidade Católica de Angola (2019–2025)
-- Microsoft Power BI para BI e Data Science · Data Science Academy (2026)
 - Fundamentos de Data Science e IA · Data Science Academy (2026)
 - Fundamentos de Dados · IBM SkillsBuild (2025)
  
-## 📈 GitHub
+## GitHub
  
 <div align="center">
   <img width="49%" src="https://raw.githubusercontent.com/cristina-dos-santos/cristina-dos-santos/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas GitHub" />
