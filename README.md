@@ -14,22 +14,11 @@
  
 ## Sobre mim
  
-Sou licenciada em Engenharia Informática pela Universidade Católica de Angola, com uma base sólida em **back-end (Java e Spring Boot)** e **bases de dados relacionais**, e estou a transitar para a área de **dados**.
+Sou licenciada em Engenharia Informática pela Universidade Católica de Angola, com uma base sólida em **back-end (Java e Spring Boot)** e **bases de dados relacionais**, e estou a transitar para a área de **engenharia de dados**.
  
 Gosto de acompanhar uma solução do início ao fim: levanto requisitos, modelo o sistema em UML, desenho a base de dados e implemento as APIs RESTful que a tornam utilizável. Onde vejo processos manuais e repetitivos, transformo-os em fluxos automáticos.
  
 O que me interessa é a ponte entre **software e dados**: sistemas que funcionam bem e dados em que se pode confiar.
- 
-## O que ando a fazer
- 
-- Pós-graduação em **Modern Data Engineering** na Universidade Europeia (2026–2027)
-- A trabalhar com **pipelines de dados** (Polars e PySpark), **plataformas cloud** e **MLOps**
-- A aprofundar **Power BI** e fundamentos de Data Science e IA
- 
-## Experiência
- 
-- **Administradora da Aplicação Kimoce** · TotalEnergies (Programa Young & Graduate) — qualidade e disponibilidade de dados críticos, relatórios de gestão e automatização de tarefas com Power Automate
-- **Desenvolvedora de Software** · WiConnect — APIs RESTful com Java e Spring Boot, PostgreSQL/MySQL, Scrum, Swagger e testes de qualidade
  
 ## Tecnologias
  
